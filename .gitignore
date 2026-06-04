@@ -1,0 +1,20 @@
+# Node
+node_modules/
+frontend/node_modules/
+
+# Env
+.env
+.env.*
+
+# Python (since you're Django)
+__pycache__/
+*.pyc
+venv/
+.env/
+
+# Build
+dist/
+build/
+
+# Misc
+.DS_Store
